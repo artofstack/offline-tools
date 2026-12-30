@@ -1,0 +1,7 @@
+node_modules/
+# 앱이 만든 오프라인 설치 exe
+dist/
+# 앱 자체의 설치 파일 (electron-builder)
+release/
+.claude/settings.local.json
+.hallmark/

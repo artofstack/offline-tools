@@ -1,0 +1,59 @@
+{
+  "name": "offline-tools",
+  "version": "0.1.5",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.js",
+  "description": "오프라인망에 옮길 도구 설치 묶음을 만드는 앱",
+  "author": "artofstack",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "icon": "node scripts/make-icon.mjs",
+    "shortcut": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/create-shortcut.ps1",
+    "dist": "electron-builder --win nsis",
+    "release": "npm version patch -m \"버전 %s\" && npm run dist"
+  },
+  "devDependencies": {
+    "electron": "45.2.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "offline-tools",
+    "productName": "Offline Tools",
+    "executableName": "OfflineTools",
+    "electronDist": "node_modules/electron/dist",
+    "asar": false,
+    "files": [
+      "electron/**",
+      "lib/**",
+      "public/**",
+      "tools/**",
+      "launcher/**",
+      "assets/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "runAfterFinish": true,
+      "shortcutName": "Offline Tools",
+      "artifactName": "OfflineTools-Setup-${version}.${ext}",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

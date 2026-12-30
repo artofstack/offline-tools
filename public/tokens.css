@@ -1,0 +1,25 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  /* 촘촘한 도구 화면. 크기와 간격은 AI Dashboard 와 같다: 본문 13px, 버튼 12px, 도구 제목 22px, 좌우 여백 20px. */
+  --space-panel: 20px; --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem; --text-sm: 0.8125rem; --text-md: 0.875rem; --text-lg: 1.0625rem; --text-xl: 1.125rem; --text-2xl: 1.25rem; --text-3xl: 1.5rem;
+  --text-display-s: 1rem; --text-display: 1.375rem; --text-section: 0.8125rem; --text-title: 0.875rem; --text-lead: 0.875rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* 원래 앱의 색 그대로 (#0a0908, #110e0c, #17130f, #2b221d, #efe7e1, #9a8e86, #f0805a, #7fc8a0, #e8c15a, #ff8f7a). */
+  --color-paper: oklch(14.1% 0.003 69); --color-paper-2: oklch(16.7% 0.007 56); --color-paper-3: oklch(19% 0.01 67); --color-selected: oklch(23% 0.013 60);
+  --color-ink: oklch(93.3% 0.012 60); --color-ink-2: oklch(79.3% 0.017 59); --color-muted: oklch(65.5% 0.019 56);
+  --color-rule: oklch(26.1% 0.017 51);
+  --color-accent: oklch(71.8% 0.147 39); --color-accent-ink: #20110b; --color-accent-hover: #ff9c76; --color-focus: oklch(71.8% 0.147 39);
+  --color-good: oklch(77.4% 0.094 159); --color-warning: oklch(82.5% 0.129 89); --color-critical: oklch(76.6% 0.14 32);
+  --color-error: var(--color-critical); --color-success: var(--color-good);
+
+  --font-display: "Pretendard", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-display);
+  --font-outlier: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radius-card: 4px; --radius-input: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.02em;
+}

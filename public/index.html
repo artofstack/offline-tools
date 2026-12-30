@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'">
+  <meta name="description" content="오프라인망 PC에 옮길 도구를 골라 설치 exe 하나로 묶는 앱">
+  <title>Offline Tools</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-tools">
+      <div class="brand">Offline<span>tools</span></div>
+      <p class="sync out-dir-line"><span class="sync-label">저장 위치</span><span id="out-dir" class="sync-value out-dir"></span></p>
+      <button id="open-out-dir" class="btn btn-tool" type="button">열기</button>
+      <button id="choose-out-dir" class="btn btn-tool" type="button">변경</button>
+    </div>
+    <div class="topbar-status">
+      <p id="updated" class="sync" role="status"><span class="sync-label">불러오는 중</span></p>
+      <button id="refresh" class="btn" type="button">새로고침</button>
+    </div>
+  </header>
+  <main class="shell">
+    <aside class="bundle" aria-labelledby="bundle-title">
+      <div class="bundle-head">
+        <h2 id="bundle-title" class="visually-hidden">도구</h2>
+        <p id="bundle-summary" class="bundle-summary" role="status"></p>
+      </div>
+      <ul id="tool-list" class="tool-list"></ul>
+      <div id="setup" class="bundle-foot"></div>
+    </aside>
+    <section id="detail" class="detail" aria-label="도구 정보">
+      <p class="detail-empty">도구 목록을 불러오는 중입니다.</p>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
