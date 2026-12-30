@@ -4,7 +4,17 @@
 
 오프라인 PC 사용자는 이 exe 하나만 받아 실행합니다. 도구 목록에 설치된 버전과 exe 에 든 버전이 나오고, 고른 도구를 설치하거나 업데이트합니다. 관리자 권한은 필요 없습니다.
 
-## 설치와 실행
+## 내려받기
+
+[Releases](https://github.com/artofstack/offline-tools/releases) 에서 `OfflineTools-Setup-<버전>.exe` 를 받아 실행합니다. Windows 64비트용이고 관리자 권한은 필요 없습니다. 화면은 한국어만 지원합니다(Korean UI only).
+
+코드 서명이 없어서 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. Releases 에 적힌 SHA-256 값이 받은 파일과 같은지 확인한 다음 **추가 정보 → 실행**을 누르세요.
+
+```powershell
+Get-FileHash .\OfflineTools-Setup-*.exe -Algorithm SHA256
+```
+
+## 소스로 실행
 
 ```bash
 npm install
